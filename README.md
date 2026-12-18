@@ -2,7 +2,7 @@
 
 Built files only, no source. Every file is on the [latest release](https://github.com/funniiboi/fprojectdownloads/releases/latest).
 
-## macOS (11 or later, Apple silicon and Intel)
+## macOS (13.3 or later, Apple silicon and Intel)
 
 Paste into Terminal and press return:
 
