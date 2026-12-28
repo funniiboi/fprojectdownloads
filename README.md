@@ -1,16 +1,18 @@
 # fProject downloads
 
+**A very early test version.** Expect faults, and keep copies of the songs that matter to you.
+
 Built files only, no source. Every file is on the [latest release](https://github.com/funniiboi/fprojectdownloads/releases/latest).
 
-## macOS (13.3 or later, Apple silicon and Intel)
+## macOS (11 or later, Apple silicon and Intel)
 
 Paste into Terminal and press return:
 
 ```sh
-curl -L https://github.com/funniiboi/fprojectdownloads/releases/latest/download/fProject-mac.pkg -o /tmp/fProject.pkg && open -W /tmp/fProject.pkg && open /Applications/fProject.app
+d=$(mktemp -d) && curl -L https://github.com/funniiboi/fprojectdownloads/releases/latest/download/fProject-mac.tar.xz | tar -xJ -C "$d" && open "$d/fProject.app" --args --setup
 ```
 
-The installer puts fProject in Applications. (macOS blocks installers that a browser downloads; Terminal doesn't trigger that.)
+fProject opens its setup window and puts itself in Applications. (macOS blocks apps that a browser downloads; Terminal doesn't trigger that.)
 
 ## Windows (10 version 1809 or later, x64)
 

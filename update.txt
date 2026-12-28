@@ -1,0 +1,83 @@
+fProject-update 1
+key 386cac599ea5c439bb57d996b989cfdddb5e346821c763af6526a7647a18a08d
+sig 19de270074567ec1bdd57aa7c3df7766a868a90664c2d545e4d9cda3b91e48041a78ea8260270450514c81973a4e3115523aa6a7fd5cac500d94440c04ea71c9
+{
+    "versions": [
+        {
+            "version": "0.5.0",
+            "date": "2026-12-28",
+            "notes": [
+                "New: This is a very early test version. Expect faults, and keep copies of the songs that matter to you",
+                "New: Notes, a view of your song where drums are rows of steps and all instruments share one piano roll",
+                "New: A chord generator in the piano roll: listen to chords, lock the ones you like, swap the others and put them in the clip",
+                "New: A plugin that crashes no longer takes fProject down. The song plays on, and Bring Back starts the plugin again",
+                "New: Capture, a button beside Record that turns what you just played into clips, even if you were not recording",
+                "New: A project is one file now. The first save turns an old project folder into one, and version 0.1.0 cannot open it",
+                "New: fProject updates itself, and Settings > Updates shows what is new",
+                "New: Notes that bend: draw a bend or vibrato on the note itself, or pick one of eight shapes",
+                "New: Pitch wheel, mod wheel, sustain pedal and pressure are recorded, and you can draw and edit them under the notes",
+                "New: Strum, arpeggio, humanise, quantise and other note tools beside the piano roll",
+                "New: The time signature can change within a song",
+                "New: Hold a sound over the bar numbers to make a drum pattern from it",
+                "New: Smart snap follows the zoom and finds triplets by itself. T turns triplets on or off",
+                "New: A right click deletes notes, clips, automation points and steps",
+                "New: Make a Copy to Send, in the File menu, packs a song with its sounds for someone else",
+                "New: A setup window for Mac, Windows and Linux that can also add the recommended plugins",
+                "New: Light or dark follows your computer",
+                "New: An app icon, and projects have an icon of their own",
+                "Better: Songs with many plugins drop out less, because plugins use all cores of your computer and tracks are worked out ahead of time",
+                "Better: Stop, jumps, cuts, loops, mutes, takes and automation no longer click",
+                "Better: Saving, and adding a big sound, no longer hold up the window",
+                "Better: You hear notes change while you drag them in the piano roll",
+                "Better: The top of the timeline has a scrollbar, the loop as a block on the bars and a row for markers",
+                "Better: The piano roll names every key, and has more room for the notes",
+                "Better: Every drum sound can loop at its own length",
+                "Better: Serum 2 plays bent notes at the right pitch with nothing to set",
+                "Better: A plugin that puts out broken sound is passed by for that moment, instead of making noise",
+                "Better: Exporting stems replaces older files only when all the new ones are ready",
+                "Better: After a crash, work that followed an undo comes back too",
+                "Better: Runs on macOS 11 and later. Version 0.1.0 needed 13.3",
+                "Fixed: Windows: the Driver setting did nothing",
+                "Fixed: About 7 ms of sound was missing at each cut in recordings longer than 10 seconds",
+                "Fixed: VST3 and Audio Unit plugins did not know the tempo and position of the song",
+                "Fixed: Exports could put tracks out of time beside a plugin with latency",
+                "Fixed: Turn into Audio could cut off the end when the tempo changes in the song",
+                "Fixed: Serum 2 could crash after an export",
+                "Fixed: Windows: fProject could crash when you quit",
+                "Fixed: With no audio output connected, a plugin's knob could go back to its old value after saving or exporting"
+            ],
+            "projectsFrom": "0.5.0",
+            "files": {
+                "mac": {
+                    "size": 84374421,
+                    "sha256": "f6208f1a4112568283c717b36006dd59cee8c93f3df6ffa4f4849dba65745cd6",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.5.0/fProject-0.5.0-mac.zip"
+                    ],
+                    "minSystem": "11.0"
+                },
+                "windows": {
+                    "size": 24229166,
+                    "sha256": "36eadaa6b59b6f7631d219e67ecace9b0bf7ba81c4dbdbc3ef061b731ec8c485",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.5.0/fProject-0.5.0-windows-x64-portable.zip"
+                    ]
+                },
+                "linux": {
+                    "size": 25818331,
+                    "sha256": "797388e79f8183a3e8822f30e518206d2c1e62f171c288bf3b0d933e55e23810",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.5.0/fProject-0.5.0-linux-x86_64.zip"
+                    ]
+                }
+            }
+        }
+    ],
+    "addresses": [
+        "https://funniimusic.com/fproject/update.txt",
+        "https://raw.githubusercontent.com/funniiboi/fprojectdownloads/main/update.txt"
+    ],
+    "page": "https://github.com/funniiboi/fprojectdownloads/releases/latest",
+    "serial": 2,
+    "date": "2026-12-28"
+}
