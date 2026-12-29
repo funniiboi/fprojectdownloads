@@ -1,6 +1,6 @@
 fProject-update 1
 key 386cac599ea5c439bb57d996b989cfdddb5e346821c763af6526a7647a18a08d
-sig 19de270074567ec1bdd57aa7c3df7766a868a90664c2d545e4d9cda3b91e48041a78ea8260270450514c81973a4e3115523aa6a7fd5cac500d94440c04ea71c9
+sig afa6004c3e31d4a4fc2e2e83b093c452d34af8fc962d3cc906ff56dcdd0c09bea8e1f3543acc4e33c2ed968f34cbfc076134ded5a100a91ddec852be74d1f104
 {
     "versions": [
         {
@@ -71,6 +71,54 @@ sig 19de270074567ec1bdd57aa7c3df7766a868a90664c2d545e4d9cda3b91e48041a78ea826027
                     ]
                 }
             }
+        },
+        {
+            "version": "0.6.0",
+            "date": "2026-12-29",
+            "notes": [
+                "New: Stretch a recording: hold Option (Alt on Windows and Linux) and drag the edge of its clip, from 25 to 400 percent",
+                "New: Automation is easier to shape. Drag a slope anywhere on its line to bend it, or right-click it for Straight, Slow Start, Fast Start, Smooth or Hold",
+                "New: Copy, cut, paste and duplicate automation. Drag with the right button along the bar numbers to mark a part",
+                "New: You see when a plugin is loading: a light runs round its slot until it is ready. One that takes long can be stopped",
+                "New: A plugin you add opens its window by itself. Settings > Plugins can turn that off",
+                "New: Drop a SoundFont (.sf2 or .sf3) on the timeline to play it with the Cart plugin",
+                "New: A sampler with several sounds has One-shot, Gate and Envelope too",
+                "New: Delete a project from its menu on the Projects page. It goes to the Trash or the Recycle Bin",
+                "Better: The window no longer stands still while a protected plugin loads",
+                "Better: One drag of a note's end in the piano roll can both bend it and change its length",
+                "Better: Slopes that start fast are now the mirror image of those that start slow. Automation and bent notes that use them move a little differently than in 0.5.0",
+                "Better: Effect slots, the mixer, the browser and the plugin lists scroll in your computer's direction, and small swipes count",
+                "Better: Automation measured in Hz is drawn the way it sounds",
+                "Fixed: Pulling a trimmed clip edge out past the end of the recording did nothing. It now stops at the end",
+                "Fixed: The sampler of a drum pad showed Gate while it played One-shot",
+                "Fixed: An automation slope dragged close to its start could not be bent all the way",
+                "Better: Projects from 0.5.0 open as before. Version 0.5.0 cannot open a project with a stretched clip or a Smooth slope, so update every computer you use"
+            ],
+            "projectsFrom": "0.6.0",
+            "files": {
+                "mac": {
+                    "size": 84612641,
+                    "sha256": "83a9b6bf17594254bba64f0e1925fdf9c12d17cbf3c57cce151032a291542795",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.0/fProject-0.6.0-mac.zip"
+                    ],
+                    "minSystem": "11.0"
+                },
+                "windows": {
+                    "size": 24299698,
+                    "sha256": "e8ef2cfb9d8f6f8b2c9f25f40e9a797f7d02a2c6f33f06053556bbcac11d412b",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.0/fProject-0.6.0-windows-x64-portable.zip"
+                    ]
+                },
+                "linux": {
+                    "size": 25928175,
+                    "sha256": "43420a0bc043d3bd960cd6827b5c4cae69806865b399ea4a5e061a02d998f51b",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.0/fProject-0.6.0-linux-x86_64.zip"
+                    ]
+                }
+            }
         }
     ],
     "addresses": [
@@ -78,6 +126,6 @@ sig 19de270074567ec1bdd57aa7c3df7766a868a90664c2d545e4d9cda3b91e48041a78ea826027
         "https://raw.githubusercontent.com/funniiboi/fprojectdownloads/main/update.txt"
     ],
     "page": "https://github.com/funniiboi/fprojectdownloads/releases/latest",
-    "serial": 2,
-    "date": "2026-12-28"
+    "serial": 3,
+    "date": "2026-12-29"
 }
