@@ -1,6 +1,6 @@
 fProject-update 1
 key 386cac599ea5c439bb57d996b989cfdddb5e346821c763af6526a7647a18a08d
-sig 363bbe72c80750ccdc37c8d20380c95d905043e411d3df2e5c14e6f6ed17af3857299f43dccf28c961502d2ec060b240785d772de32f410a68fcdc2f2a7b2d74
+sig a4af4a69b6c2cfe812af7dd23f03b48f891f15636ab68c8ef8b3117f0883aab428f31d431f74b5746505876e5be984c736b448beab0c0fd27d6bc8fb92c52b7b
 {
     "versions": [
         {
@@ -231,6 +231,38 @@ sig 363bbe72c80750ccdc37c8d20380c95d905043e411d3df2e5c14e6f6ed17af3857299f43dccf
                     ]
                 }
             }
+        },
+        {
+            "version": "0.6.4",
+            "date": "2026-12-30",
+            "notes": [
+                "Better: Scrolling with the mouse wheel no longer changes a volume, a pan or any other slider or knob under the mouse"
+            ],
+            "projectsFrom": "0.6.0",
+            "files": {
+                "mac": {
+                    "size": 84696065,
+                    "sha256": "3a5aa95f7521180ec804d9af55c3bf1bebe00c2752266b1569dbdab8eb7d34ca",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.4/fProject-0.6.4-mac.zip"
+                    ],
+                    "minSystem": "11.0"
+                },
+                "windows": {
+                    "size": 24340175,
+                    "sha256": "d21aa064aab505cce44aa66bba052414e5045cf6683f24c7e9615f756c12d2a9",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.4/fProject-0.6.4-windows-x64-portable.zip"
+                    ]
+                },
+                "linux": {
+                    "size": 25973034,
+                    "sha256": "7f67beeb7fb12ce064fc0f8449dc257e661f51a1be6e1ce7d20186f08f04ee94",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.4/fProject-0.6.4-linux-x86_64.zip"
+                    ]
+                }
+            }
         }
     ],
     "addresses": [
@@ -238,6 +270,6 @@ sig 363bbe72c80750ccdc37c8d20380c95d905043e411d3df2e5c14e6f6ed17af3857299f43dccf
         "https://raw.githubusercontent.com/funniiboi/fprojectdownloads/main/update.txt"
     ],
     "page": "https://github.com/funniiboi/fprojectdownloads/releases/latest",
-    "serial": 6,
+    "serial": 7,
     "date": "2026-12-30"
 }
