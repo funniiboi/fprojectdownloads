@@ -1,6 +1,6 @@
 fProject-update 1
 key 386cac599ea5c439bb57d996b989cfdddb5e346821c763af6526a7647a18a08d
-sig e0d344b4c6813ff7dc07e52c52989c0022c4517eaf8c21918e71bb6cd326206406916b784eb7f934fb1926bde835b699977bc34b6b449fa28440be7894c04a5a
+sig 47fcff255aa4ca3ce38f3d4d165dcaa5e320d24aa1c87ed830b84f6b792d8b00e0343ed0c2a5f0b843d1a855f4a9ecbff6e785dc7dbaf8c3b44a19b0a9f0cef0
 {
     "versions": [
         {
@@ -166,6 +166,39 @@ sig e0d344b4c6813ff7dc07e52c52989c0022c4517eaf8c21918e71bb6cd326206406916b784eb7
                     ]
                 }
             }
+        },
+        {
+            "version": "0.6.2",
+            "date": "2026-12-29",
+            "notes": [
+                "Better: The playhead and the meters move at your screen's full refresh rate",
+                "New: Scrolling and zooming with a mouse wheel is smooth. It can be turned off in Settings > Appearance"
+            ],
+            "projectsFrom": "0.6.0",
+            "files": {
+                "mac": {
+                    "size": 84695465,
+                    "sha256": "a4ed6438e354483b5bac652ac909411428944077fc1c6348de3dc23bccd3cc44",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.2/fProject-0.6.2-mac.zip"
+                    ],
+                    "minSystem": "11.0"
+                },
+                "windows": {
+                    "size": 24339532,
+                    "sha256": "b617ce27e3c9954e729289a9f6910eda7a38b8ceccd5115cc37114051b79ae30",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.2/fProject-0.6.2-windows-x64-portable.zip"
+                    ]
+                },
+                "linux": {
+                    "size": 25971879,
+                    "sha256": "fde3381d044310df93d064a58a317e02d2370eb3b3013dfaf26957f46e80eb39",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.2/fProject-0.6.2-linux-x86_64.zip"
+                    ]
+                }
+            }
         }
     ],
     "addresses": [
@@ -173,6 +206,6 @@ sig e0d344b4c6813ff7dc07e52c52989c0022c4517eaf8c21918e71bb6cd326206406916b784eb7
         "https://raw.githubusercontent.com/funniiboi/fprojectdownloads/main/update.txt"
     ],
     "page": "https://github.com/funniiboi/fprojectdownloads/releases/latest",
-    "serial": 4,
+    "serial": 5,
     "date": "2026-12-29"
 }
