@@ -1,6 +1,6 @@
 fProject-update 1
 key 386cac599ea5c439bb57d996b989cfdddb5e346821c763af6526a7647a18a08d
-sig 47fcff255aa4ca3ce38f3d4d165dcaa5e320d24aa1c87ed830b84f6b792d8b00e0343ed0c2a5f0b843d1a855f4a9ecbff6e785dc7dbaf8c3b44a19b0a9f0cef0
+sig 363bbe72c80750ccdc37c8d20380c95d905043e411d3df2e5c14e6f6ed17af3857299f43dccf28c961502d2ec060b240785d772de32f410a68fcdc2f2a7b2d74
 {
     "versions": [
         {
@@ -199,6 +199,38 @@ sig 47fcff255aa4ca3ce38f3d4d165dcaa5e320d24aa1c87ed830b84f6b792d8b00e0343ed0c2a5
                     ]
                 }
             }
+        },
+        {
+            "version": "0.6.3",
+            "date": "2026-12-30",
+            "notes": [
+                "Fixed: The vibrato icon and the points of a bent note stay while you move the mouse to them"
+            ],
+            "projectsFrom": "0.6.0",
+            "files": {
+                "mac": {
+                    "size": 84696878,
+                    "sha256": "89b44d7f39acab8bef839df21ae608f8a125baf8f49269ad79191c66d025a395",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.3/fProject-0.6.3-mac.zip"
+                    ],
+                    "minSystem": "11.0"
+                },
+                "windows": {
+                    "size": 24340455,
+                    "sha256": "4a18590470941c69bb8cafaa21e4c3687c797cd699149466a10b697234a38343",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.3/fProject-0.6.3-windows-x64-portable.zip"
+                    ]
+                },
+                "linux": {
+                    "size": 25972876,
+                    "sha256": "71f7d2bc3a73373046af382ff2fd1885eb0aa51ee86c8f7950f56c91c9970be4",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.3/fProject-0.6.3-linux-x86_64.zip"
+                    ]
+                }
+            }
         }
     ],
     "addresses": [
@@ -206,6 +238,6 @@ sig 47fcff255aa4ca3ce38f3d4d165dcaa5e320d24aa1c87ed830b84f6b792d8b00e0343ed0c2a5
         "https://raw.githubusercontent.com/funniiboi/fprojectdownloads/main/update.txt"
     ],
     "page": "https://github.com/funniiboi/fprojectdownloads/releases/latest",
-    "serial": 5,
-    "date": "2026-12-29"
+    "serial": 6,
+    "date": "2026-12-30"
 }
