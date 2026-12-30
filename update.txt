@@ -1,6 +1,6 @@
 fProject-update 1
 key 386cac599ea5c439bb57d996b989cfdddb5e346821c763af6526a7647a18a08d
-sig a4af4a69b6c2cfe812af7dd23f03b48f891f15636ab68c8ef8b3117f0883aab428f31d431f74b5746505876e5be984c736b448beab0c0fd27d6bc8fb92c52b7b
+sig 5a49bf145880119e3542c7ad5ce6cc4607da5d24e13eec1e149a5bf4d193d3fe0598c53dc13b652410293ffde192f8ca14d139906321a3f62995c1c4fcb629e7
 {
     "versions": [
         {
@@ -263,6 +263,38 @@ sig a4af4a69b6c2cfe812af7dd23f03b48f891f15636ab68c8ef8b3117f0883aab428f31d431f74
                     ]
                 }
             }
+        },
+        {
+            "version": "0.6.5",
+            "date": "2026-12-30",
+            "notes": [
+                "Better: Zooming is much smoother in songs with many clips"
+            ],
+            "projectsFrom": "0.6.0",
+            "files": {
+                "mac": {
+                    "size": 84719406,
+                    "sha256": "313e6b201b635a4046e781dcad57170a0595a8fd4c5da74848f9bb254294f689",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.5/fProject-0.6.5-mac.zip"
+                    ],
+                    "minSystem": "11.0"
+                },
+                "windows": {
+                    "size": 24348671,
+                    "sha256": "6c5040c881d5f6fed95d6618da2bf61128c673b808d561e556dda0b4564eef1b",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.5/fProject-0.6.5-windows-x64-portable.zip"
+                    ]
+                },
+                "linux": {
+                    "size": 25982138,
+                    "sha256": "fec0a2692ab429211dd00282cd197da0908e46d60989d7405ee179a8118c257b",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.5/fProject-0.6.5-linux-x86_64.zip"
+                    ]
+                }
+            }
         }
     ],
     "addresses": [
@@ -270,6 +302,6 @@ sig a4af4a69b6c2cfe812af7dd23f03b48f891f15636ab68c8ef8b3117f0883aab428f31d431f74
         "https://raw.githubusercontent.com/funniiboi/fprojectdownloads/main/update.txt"
     ],
     "page": "https://github.com/funniiboi/fprojectdownloads/releases/latest",
-    "serial": 7,
+    "serial": 8,
     "date": "2026-12-30"
 }
