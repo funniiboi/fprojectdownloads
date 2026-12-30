@@ -1,6 +1,6 @@
 fProject-update 1
 key 386cac599ea5c439bb57d996b989cfdddb5e346821c763af6526a7647a18a08d
-sig afa6004c3e31d4a4fc2e2e83b093c452d34af8fc962d3cc906ff56dcdd0c09bea8e1f3543acc4e33c2ed968f34cbfc076134ded5a100a91ddec852be74d1f104
+sig e0d344b4c6813ff7dc07e52c52989c0022c4517eaf8c21918e71bb6cd326206406916b784eb7f934fb1926bde835b699977bc34b6b449fa28440be7894c04a5a
 {
     "versions": [
         {
@@ -119,6 +119,53 @@ sig afa6004c3e31d4a4fc2e2e83b093c452d34af8fc962d3cc906ff56dcdd0c09bea8e1f3543acc
                     ]
                 }
             }
+        },
+        {
+            "version": "0.6.1",
+            "date": "2026-12-29",
+            "notes": [
+                "New: Turn an audio clip up or down with the dot at its bottom, by dragging it. A double-click puts it back",
+                "New: Hold the middle mouse button to grab the arrangement, the bar numbers or the piano roll and move around",
+                "New: Copy and paste the tempo with a right click on it",
+                "Better: A new note is as long as the last one you resized or clicked",
+                "Better: Pull a note's end or start up or down and it slides from one end to the other, with no extra points",
+                "Fixed: Vibrato can be drawn on every part of a bent note, not only on one",
+                "Better: Sounds and folders you add to your packs show up in the browser by themselves",
+                "Better: A recording you drag shows its wave where it will land",
+                "Better: A click beside a plugin's window closes it. Playing, the tempo and the piano roll's keys leave it open",
+                "Better: Choosing a tempo mode takes the tempo you have now as the song's own",
+                "Better: A plugin too large for your screen is drawn smaller where the plugin allows it, instead of being cut off",
+                "Fixed: Plugin windows could open with their title bar out of reach",
+                "Fixed: Vital plays bent notes at the pitch you drew, with nothing to set",
+                "Fixed: Windows and Linux showed the Mac's key names in some tips and menus",
+                "Fixed: The tempo did not follow a curved slope the way it was drawn. Songs with such slopes now play them as drawn, so their timing changes a little",
+                "Fixed: In the mixer, a track with many sends left empty space in all the others"
+            ],
+            "projectsFrom": "0.6.0",
+            "files": {
+                "mac": {
+                    "size": 84674672,
+                    "sha256": "3a983a717e426a79361e30b1d9c0863fd38500fc48d32c7e8003d96f3ce0dee7",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.1/fProject-0.6.1-mac.zip"
+                    ],
+                    "minSystem": "11.0"
+                },
+                "windows": {
+                    "size": 24331411,
+                    "sha256": "e89f7644b4a237c271ef5fce2adf56a05e68cd26724e72b8ef01adeb530a4042",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.1/fProject-0.6.1-windows-x64-portable.zip"
+                    ]
+                },
+                "linux": {
+                    "size": 25962644,
+                    "sha256": "44474ccf48c3ae00fd9c698003a6edf83d77c86224591888e871367c40a8084a",
+                    "urls": [
+                        "https://github.com/funniiboi/fprojectdownloads/releases/download/v0.6.1/fProject-0.6.1-linux-x86_64.zip"
+                    ]
+                }
+            }
         }
     ],
     "addresses": [
@@ -126,6 +173,6 @@ sig afa6004c3e31d4a4fc2e2e83b093c452d34af8fc962d3cc906ff56dcdd0c09bea8e1f3543acc
         "https://raw.githubusercontent.com/funniiboi/fprojectdownloads/main/update.txt"
     ],
     "page": "https://github.com/funniiboi/fprojectdownloads/releases/latest",
-    "serial": 3,
+    "serial": 4,
     "date": "2026-12-29"
 }
